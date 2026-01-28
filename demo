@@ -1,0 +1,10 @@
+# Azure MSIEM Threat Detection Project
+**Student:** YOUR_NAME **Date:** Jan 28, 2026  
+**Status:** COMPLETE - Cloud SIEM Implementation
+
+## Project Overview
+**Built:** Azure Log Analytics + Sentinel (MSIEM)  
+**Purpose:** Real-time threat detection, log management  
+**Cost:** FREE tier ($200 Azure credit)
+
+## Architecture Diagram
