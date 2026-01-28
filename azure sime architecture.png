@@ -1,0 +1,25 @@
+
+
+  ┌─────────────────┐    ┌──────────────────┐
+  │   INTERNET      │───▶│  Azure Firewall   │
+  └─────────────────┘    └────────┬──────────┘
+                                 │
+  ┌─────────────────┐    ┌──────────────┐   ┌─────────────────┐
+  │   VM1 Ubuntu    │───▶│   VNet       │──▶│ Log Analytics   │
+  │ 10.0.1.4 NGINX  │    │10.0.0.0/16   │   │ Workspace       │
+  └─────────────────┘    │ NSG Rules    │   └────────┬───────┘
+                         └──────┬───────┘            │
+                                │                    │
+                         ┌──────▼──────┘            │
+                         │ Microsoft Sentinel       │
+                         │  ├─ KQL Detection Rules  │
+                         │  ├─ Threat Hunting       │
+                         │  └─ Incident Response   │
+                         └──────────────┘            │
+                                                    │
+                                             ┌──────▼──────┐
+                                             │   MS Teams   │
+                                             │   ALERTS     │
+                                             └──────────────┘
+
+SIEM Data Flow: NGINX Logs → AMA → Log Analytics → Sentinel → Teams Alerts
